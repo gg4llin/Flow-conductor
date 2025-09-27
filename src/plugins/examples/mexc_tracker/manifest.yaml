@@ -1,0 +1,19 @@
+name: mexc_tracker
+version: 0.1.0
+category: finance
+description: "Crypto strategy generation using MEXC exchange data via Orchestra engine."
+capabilities:
+  missions:
+    - crypto_strategy
+  facets:
+    - Resource Orchestration
+    - Learning Velocity
+permissions:
+  apis:
+    - mexc
+  scopes:
+    - read_market_data
+    - place_paper_orders
+runtime:
+  language: python
+  entrypoint: strategy.py:CryptoStrategyBuilder

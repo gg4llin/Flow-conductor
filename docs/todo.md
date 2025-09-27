@@ -1,0 +1,23 @@
+# Core TODOs
+
+- [ ] Author docker-compose stack under `infra/homelab/` with conductor, NATS, Postgres, Grafana.
+- [x] Scaffold mission planner service (`src/conductor/mission_planner.py`) with rubric integration points.
+- [x] Define worker templates (`src/workers/base_worker.py`) and Experiment Director implementation.
+- [x] Add mission planner unit test stubs.
+- [x] Build Python SDK skeleton (`sdk/python/`) with manifest schema and local simulator.
+- [x] Deliver TypeScript SDK client scaffolding (`sdk/typescript/src/`).
+- [x] Introduce feedback/learning module scaffolds and provider adapters.
+- [x] Create Prompt Engine + evolution manager design/implementation for adaptive missions.
+- [x] Author plugin templates for MEXC crypto strategy and SEO trends creatives.
+- [x] Document Hyper-V deployment architecture for homelab startup environment.
+- [ ] Implement CLI scaffolder (`sdk/cli/`) supporting `init`, `sandbox:test`, `promote` commands.
+- [x] Write ADR template in `docs/decisions/000-template.md` and capture initial architectural choices.
+- [ ] Draft security baseline checklist covering secrets, RBAC, incident handling.
+- [ ] Create sample plugin reference project demonstrating external AI routing.
+- [ ] Set up CI/CD pipeline (GitHub Actions) for linting, tests, and container builds.
+- [ ] Prepare public documentation site (Docusaurus or MkDocs) fed by `/docs` content.
+- [ ] Implement mission graph persistence service and orchestration bus integration.
+- [ ] Build worker runtime service template with HTTP/gRPC ingress and lifecycle events.
+- [ ] Stand up feedback agent service consuming telemetry stream (Kafka/NATS).
+- [ ] Package plugin templates as installable bundles and add sandbox validation tests.
+- [ ] Integrate Prompt Engine with dashboard tasking workflow and knowledge base suggestions.
